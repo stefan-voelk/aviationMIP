@@ -1,0 +1,22 @@
+# AviationMIP analysis environment
+# Install with:  pip install -r requirements.txt
+# Requires Python >=3.12, <3.15 (constrained by pyam and numpy)
+
+# --- IAMC-format data handling ---
+pyam-iamc>=4.0,<5          # reads/validates IAMC submissions (also pulls in pint, iam-units, scipy)
+pandas>=2.2,<4
+numpy>=2.0,<2.5            # pyam 4.0 requires numpy<2.5
+openpyxl>=3.1              # read .xlsx submission files
+xlsxwriter>=3.0            # write .xlsx outputs via pyam
+
+# --- Plotting ---
+matplotlib>=3.8,<3.11      # pyam 4.0 requires matplotlib<3.11
+seaborn>=0.13
+
+# --- Notebooks ---
+jupyterlab>=4.2
+ipykernel>=7.4
+ipywidgets>=8.1            # interactive widgets / progress bars in notebooks
+
+# --- Testing (for code in src/ and test/) ---
+pytest>=8.0
